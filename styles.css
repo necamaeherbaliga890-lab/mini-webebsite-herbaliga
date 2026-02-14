@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FF69B4;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Header & Navigation */
+header {
+  background-color: #c2185b;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  color: #ffffff;
+  margin: 0;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f1c40f;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #FF69B4;
+}
+
+/* Sections */
+section {
+  margin-bottom: 30px;
+}
+
+section h2 {
+  color: #ffffff;
+  border-bottom: 2px solid #f1c40f;
+  padding-bottom: 5px;
+}
+
+/* Featured */
+.featured {
+  background-color: #c2185b;
+  padding: 20px;
+  border-left: 5px solid #c2185b;
+}
+
+/* Services Cards */
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  ext-align: center;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  text-align: center;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* Form */
+form {
+  margin-top: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #c2185b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #f1c40f;
+  color: #000;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #c2185b;
+  color: #ffffff;
+}
